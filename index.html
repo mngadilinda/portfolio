@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linda Mngadi — Selected work</title>
+    <meta
+      name="description"
+      content="Portfolio of live products by Linda Mngadi: PLOO-tos, LandVest, Ed-Master, Banking CX, and Biz-Dorp."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#work">Skip to work</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="mark" href="#top" aria-label="Linda Mngadi, home">LM</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero wrap">
+        <h1>Linda Mngadi</h1>
+        <p class="lede">
+          I build live products for saving together, learning mathematics,
+          shopping locally, and reading customer experience in public data.
+        </p>
+        <a class="hero-link" href="#work">View the projects</a>
+      </section>
+
+      <section class="work wrap" id="work">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter is-active" type="button" data-filter="all">
+              All
+            </button>
+            <button class="filter" type="button" data-filter="finance">
+              Finance
+            </button>
+            <button class="filter" type="button" data-filter="education">
+              Education
+            </button>
+            <button class="filter" type="button" data-filter="commerce">
+              Commerce
+            </button>
+            <button class="filter" type="button" data-filter="analytics">
+              Analytics
+            </button>
+          </div>
+        </div>
+
+        <div class="project-list" id="project-list">
+          <article class="project" data-category="finance">
+            <div class="project-preview preview-plootos" aria-hidden="true">
+              <span>PLOO-tos</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">01 · Fintech</p>
+              <h3>PLOO-tos</h3>
+              <p>
+                A platform for group savings and collective investment in vetted
+                small businesses. Members can manage contributions, withdrawals,
+                and shared opportunities in one place.
+              </p>
+              <a
+                class="visit"
+                href="https://www.plootos.co.za/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >plootos.co.za</a
+              >
+            </div>
+          </article>
+
+          <article class="project" data-category="finance">
+            <div class="project-preview preview-landvest" aria-hidden="true">
+              <span>LandVest</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">02 · Property</p>
+              <h3>LandVest</h3>
+              <p>
+                Investors pool funds to acquire property across South Africa,
+                from farmland to commercial space. Funds sit in escrow until a
+                listing is fully funded, then ownership moves to the group.
+              </p>
+              <a
+                class="visit"
+                href="https://www.land-vest.co.za/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >land-vest.co.za</a
+              >
+            </div>
+          </article>
+
+          <article class="project" data-category="education">
+            <div class="project-preview preview-edmaster" aria-hidden="true">
+              <span>Ed-Master</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">03 · Education</p>
+              <h3>Ed-Master</h3>
+              <p>
+                An online school of mathematical computing, with interactive
+                lessons, assessments, grade-level competitions, and a free math
+                sprint that needs no login to start.
+              </p>
+              <a
+                class="visit"
+                href="https://www.ed-master.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >ed-master.com</a
+              >
+            </div>
+          </article>
+
+          <article class="project" data-category="analytics">
+            <div class="project-preview preview-banking" aria-hidden="true">
+              <span>Banking CX</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">04 · Analytics</p>
+              <h3>Banking CX</h3>
+              <p>
+                A public dashboard of Hellopeter and app-store reviews for South
+                African banks. It tracks star mix, themes, and customer comments
+                without storing reviewer names.
+              </p>
+              <a
+                class="visit"
+                href="https://bank-cx-sentiments-production.up.railway.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open dashboard</a
+              >
+            </div>
+          </article>
+
+          <article class="project" data-category="commerce">
+            <div class="project-preview preview-bizdorp" aria-hidden="true">
+              <span>Biz-Dorp</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">05 · Local commerce</p>
+              <h3>Biz-Dorp</h3>
+              <p>
+                A local marketplace for finding verified businesses in your
+                town. Shoppers can search nearby stores, browse trusted sellers,
+                and support neighbourhood trade.
+              </p>
+              <a
+                class="visit"
+                href="https://www.biz-dorp.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >biz-dorp.com</a
+              >
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>
+          No projects in this category yet.
+        </p>
+      </section>
+
+      <section class="about wrap" id="about">
+        <h2>About</h2>
+        <p>
+          These are products I have put on the web: tools for community
+          investing, a mathematics learning platform, a town-level marketplace,
+          and a review dashboard for banking customer experience. Each one is
+          live, and the links above open the current sites.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="footer-name">Linda Mngadi</p>
+          <p class="footer-note">Johannesburg, South Africa</p>
+        </div>
+        <div class="footer-links">
+          <a
+            href="https://www.linkedin.com/in/linda-mngadi-17761117a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            href="https://github.com/mngadilinda"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </div>
+        <p class="copyright">© <span id="year">2026</span></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
