@@ -1,0 +1,23 @@
+:root {
+  --accent: #1b4d32;
+}
+
+table {
+  margin-top: 18px;
+}
+
+.is-nedbank td {
+  color: var(--ink);
+  font-weight: 500;
+  background: #e7efe9;
+}
+
+.nedbank-stars {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+@media (max-width: 820px) {
+  .nedbank-stars {
+    grid-template-columns: 1fr;
+  }
+}

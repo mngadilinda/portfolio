@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Two dashboards, a Nedbank reading</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="deck.css" />
+    <link rel="stylesheet" href="deck-nedbank.css" />
+  </head>
+  <body>
+    <div class="deck" id="deck">
+      <header class="deck-bar">
+        <p class="deck-kicker">Banking CX · SA Analytics · Nedbank reading</p>
+        <p class="deck-count"><span id="slide-now">1</span> / <span id="slide-total">13</span></p>
+      </header>
+
+      <main>
+        <section class="slide is-active" data-title="Title">
+          <p class="eyebrow">From a Nedbank seat</p>
+          <h1>Two dashboards,<br />one household</h1>
+          <p class="lede">
+            Banking CX records what clients say about South African banks.
+            SA Analytics records the economy those clients are living in.
+            This reading keeps that shared picture, and looks at it from
+            Nedbank’s side of the market.
+          </p>
+          <div class="pair">
+            <a href="https://bank-cx-sentiments-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Banking CX</a>
+            <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">SA Analytics</a>
+          </div>
+        </section>
+
+        <section class="slide" data-title="How to read them">
+          <p class="eyebrow">Method</p>
+          <h2>The market view. in a Nedbank view.</h2>
+          <div class="split">
+            <article>
+              <p class="label">What stays the same</p>
+              <h3>The household picture</h3>
+              <p>
+                Prices, rates, jobs, debt, and spending still describe the
+                country. The public review record still describes ten banks.
+                Neither dashboard proves that the economy caused a review.
+              </p>
+            </article>
+            <article>
+              <p class="label">What changes</p>
+              <h3>The point of view</h3>
+              <p>
+                A Nedbank audience hears where its own public record sits
+                inside that market: the score, the themes, the source split,
+                and the deposit comparison.
+              </p>
+            </article>
+          </div>
+          <p class="note">
+            Review figures below are the stored Banking CX slice from
+            1 September 2026 to 31 December 2026, read on 1 January 2027.
+            Share of reviews is a share of stored reviews, not of customers
+            or deposits.
+          </p>
+        </section>
+
+        <section class="slide" data-title="The economy now">
+          <p class="eyebrow">SA Analytics · the room Nedbank customers are in</p>
+          <h2>Money is expensive, growth is thin, jobs are scarce</h2>
+          <div class="metrics">
+            <div><strong>5.4%</strong><span>Headline CPI, November 2026</span></div>
+            <div><strong>7.9%</strong><span>Producer prices, November 2026</span></div>
+            <div><strong>10.75%</strong><span>Prime lending rate</span></div>
+            <div><strong>7.25%</strong><span>SARB policy rate</span></div>
+            <div><strong>R17.75</strong><span>Rand per US dollar</span></div>
+            <div><strong>0.4%</strong><span>GDP growth, Q3 2026</span></div>
+            <div><strong>33.7%</strong><span>Official unemployment, Q3 2026</span></div>
+            <div><strong>8.6m</strong><span>People unemployed</span></div>
+          </div>
+          <p class="note">
+            This is the setting for every bank in the review set. A fee, a
+            failed payment, or a long wait on the contact centre is felt
+            inside these numbers, including by Nedbank customers.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Households">
+          <p class="eyebrow">SA Analytics · income, spending, and affordability</p>
+          <h2>Households are spending, and carrying debt</h2>
+          <div class="split">
+            <div class="metrics compact">
+              <div><strong>R5,261bn</strong><span>Disposable income, Q3 2026 annualised</span></div>
+              <div><strong>R5,346bn</strong><span>Household consumption</span></div>
+              <div><strong>61.3%</strong><span>Debt as a share of disposable income</span></div>
+              <div><strong>8.3%</strong><span>Debt-service cost as a share of disposable income</span></div>
+            </div>
+            <div>
+              <p class="label">Where spending goes</p>
+              <ul class="bars">
+                <li><span>Food and non-alcoholic beverages</span><b>16.9%</b></li>
+                <li><span>Transport</span><b>16.5%</b></li>
+                <li><span>Housing, water, electricity and fuels</span><b>14.9%</b></li>
+                <li><span>Miscellaneous goods and services</span><b>12.1%</b></li>
+              </ul>
+              <p class="note">
+                Food, transport, and housing already take a large share of
+                spending. For a retail bank, that is the daily path of
+                payments, cards, and account access.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-title="Work">
+          <p class="eyebrow">SA Analytics · employment, Q3 2026</p>
+          <h2>A national bank book sits on uneven local labour markets</h2>
+          <div class="metrics">
+            <div><strong>16.8m</strong><span>Employed</span></div>
+            <div><strong>8.6m</strong><span>Unemployed</span></div>
+            <div><strong>59.9%</strong><span>Participation rate</span></div>
+            <div><strong>33.7%</strong><span>South Africa unemployment</span></div>
+          </div>
+          <div class="province">
+            <p><span>Western Cape</span><b>19.4%</b></p>
+            <p><span>Limpopo</span><b>30.2%</b></p>
+            <p><span>KwaZulu-Natal</span><b>33.3%</b></p>
+            <p><span>Gauteng</span><b>35.7%</b></p>
+            <p><span>North West</span><b>38.1%</b></p>
+            <p><span>Eastern Cape</span><b>44.3%</b></p>
+          </div>
+          <p class="note">
+            Western Cape unemployment is 19.4%. Eastern Cape unemployment is
+            44.3%. A single Nedbank score, like a single national bank score,
+            sits on top of those different conditions.
+          </p>
+        </section>
+
+        <section class="slide" data-title="The market">
+          <p class="eyebrow">Banking CX · the ten-bank public record</p>
+          <h2>Nedbank is reading a harsh market, not a quiet one</h2>
+          <div class="metrics">
+            <div><strong>12,627</strong><span>Stored reviews</span></div>
+            <div><strong>10</strong><span>Banks</span></div>
+            <div><strong>2.75</strong><span>Market average stars</span></div>
+            <div><strong>55%</strong><span>Market 1–2 star share</span></div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Bank</th>
+                <th>Reviews</th>
+                <th>Average stars</th>
+                <th>1–2 star share</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>FNB</td>
+                <td>2,620</td>
+                <td>2.03</td>
+                <td>73.7%</td>
+              </tr>
+              <tr class="is-nedbank">
+                <td>Nedbank</td>
+                <td>1,220</td>
+                <td>2.22</td>
+                <td>68.5%</td>
+              </tr>
+              <tr>
+                <td>Standard Bank</td>
+                <td>1,798</td>
+                <td>2.40</td>
+                <td>63.6%</td>
+              </tr>
+              <tr>
+                <td>Absa</td>
+                <td>1,549</td>
+                <td>2.51</td>
+                <td>61.1%</td>
+              </tr>
+              <tr>
+                <td>Capitec</td>
+                <td>1,823</td>
+                <td>2.88</td>
+                <td>51.3%</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            These five are the scale leaders used later for deposits. The
+            combined page mixes Hellopeter and app-store reviews. Nedbank’s
+            2.22 sits below the ten-bank average of 2.75.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Nedbank record">
+          <p class="eyebrow">Banking CX · Nedbank, Hellopeter and app stores</p>
+          <h2>The Nedbank public record is polarised</h2>
+          <div class="metrics">
+            <div><strong>1,220</strong><span>Nedbank reviews, 9.66% of the stored set</span></div>
+            <div><strong>2.22</strong><span>Average stars</span></div>
+            <div><strong>68.5%</strong><span>Rated 1 or 2 stars</span></div>
+            <div><strong>783</strong><span>Reviews rated 1 star</span></div>
+          </div>
+          <div class="theme-grid nedbank-stars">
+            <p><span>1 star</span><b>783</b></p>
+            <p><span>2 stars</span><b>53</b></p>
+            <p><span>3 stars</span><b>31</b></p>
+            <p><span>4 stars</span><b>33</b></p>
+            <p><span>5 stars</span><b>320</b></p>
+          </div>
+          <p class="note">
+            Most of the stored Nedbank reviews sit at the two ends: 783 at
+            one star, and 320 at five stars. The middle of the scale is thin.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Where they meet">
+          <p class="eyebrow">The two dashboards, on Nedbank themes</p>
+          <h2>Household pressure and Nedbank complaints meet in service and payments</h2>
+          <div class="ties">
+            <article>
+              <p class="label">Fees and debt</p>
+              <p>
+                Prime is 10.75% and debt service is 8.3% of disposable income.
+                Nedbank reviews that mention fees average 1.2 stars, across
+                127 mentions.
+              </p>
+            </article>
+            <article>
+              <p class="label">Everyday payments</p>
+              <p>
+                Food, transport, and housing dominate spending. Nedbank
+                transaction mentions average 1.4 stars, across 396 mentions.
+              </p>
+            </article>
+            <article>
+              <p class="label">Being heard</p>
+              <p>
+                Customer service is the largest Nedbank theme: 486 mentions,
+                averaging 1.3 stars. Fair treatment averages 1.1 stars.
+              </p>
+            </article>
+            <article>
+              <p class="label">Where the review arrives</p>
+              <p>
+                Contact-centre mentions average 1.2 stars. App mentions
+                average 3.3 stars. The channel changes the score.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="slide" data-title="Themes">
+          <p class="eyebrow">Banking CX · Nedbank theme scores</p>
+          <h2>Digital is the milder Nedbank theme. Service and fairness are not.</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Theme</th>
+                <th>Mentions</th>
+                <th>Average stars</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Customer service</td>
+                <td>486</td>
+                <td>1.3</td>
+              </tr>
+              <tr>
+                <td>Transactions</td>
+                <td>396</td>
+                <td>1.4</td>
+              </tr>
+              <tr>
+                <td>Digital banking</td>
+                <td>358</td>
+                <td>2.4</td>
+              </tr>
+              <tr>
+                <td>Branch experience</td>
+                <td>189</td>
+                <td>1.4</td>
+              </tr>
+              <tr>
+                <td>Fees and pricing</td>
+                <td>127</td>
+                <td>1.2</td>
+              </tr>
+              <tr>
+                <td>Fair treatment</td>
+                <td>73</td>
+                <td>1.1</td>
+              </tr>
+              <tr>
+                <td>Fraud handling</td>
+                <td>40</td>
+                <td>1.4</td>
+              </tr>
+              <tr>
+                <td>Account access</td>
+                <td>38</td>
+                <td>1.1</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            A review can mention more than one theme. Digital banking is the
+            only Nedbank theme in this set above 2 stars. Read beside SA
+            Analytics, the harder themes are the ones a stretched household
+            meets when money has to move, or when a problem has to be fixed.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Two review rooms">
+          <p class="eyebrow">Banking CX · source matters for Nedbank</p>
+          <h2>Hellopeter and the app stores tell Nedbank two stories</h2>
+          <div class="split">
+            <article>
+              <p class="label">Hellopeter</p>
+              <h3>The complaint room</h3>
+              <div class="metrics compact">
+                <div><strong>701</strong><span>Reviews</span></div>
+                <div><strong>1.22</strong><span>Average stars</span></div>
+                <div><strong>94.4%</strong><span>1–2 star share</span></div>
+              </div>
+            </article>
+            <article>
+              <p class="label">Google Play and Apple</p>
+              <h3>The app-store room</h3>
+              <div class="metrics compact">
+                <div><strong>519</strong><span>Reviews</span></div>
+                <div><strong>3.58</strong><span>Average stars</span></div>
+                <div><strong>33.5%</strong><span>1–2 star share</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="note">
+            Google Play holds 409 Nedbank reviews at 3.60 stars. Apple holds
+            110 at 3.51. The 2.22 average on the combined Nedbank slice is
+            pulled down by Hellopeter. A Nedbank reading has to keep the two
+            rooms apart.
+          </p>
+        </section>
+
+        <section class="slide" data-title="App-store peers">
+          <p class="eyebrow">Banking CX · app stores, scale leaders</p>
+          <h2>On the app stores, Nedbank sits at the lower end of the six</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Bank</th>
+                <th>Reviews</th>
+                <th>Average stars</th>
+                <th>1–2 star share</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Discovery Bank</td>
+                <td>661</td>
+                <td>4.33</td>
+                <td>13.9%</td>
+              </tr>
+              <tr>
+                <td>Capitec</td>
+                <td>1,032</td>
+                <td>4.04</td>
+                <td>20.7%</td>
+              </tr>
+              <tr>
+                <td>FNB</td>
+                <td>717</td>
+                <td>4.02</td>
+                <td>21.8%</td>
+              </tr>
+              <tr>
+                <td>Absa</td>
+                <td>629</td>
+                <td>3.77</td>
+                <td>28.0%</td>
+              </tr>
+              <tr>
+                <td>Standard Bank</td>
+                <td>857</td>
+                <td>3.65</td>
+                <td>31.0%</td>
+              </tr>
+              <tr class="is-nedbank">
+                <td>Nedbank</td>
+                <td>519</td>
+                <td>3.58</td>
+                <td>33.5%</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            The six scale leaders together average 3.91 stars on 4,415
+            app-store reviews. South Africa as a whole still sits above most
+            regional reference sets. Inside the South African six, Nedbank’s
+            app-store average is the lowest in this slice.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Deposits">
+          <p class="eyebrow">Banking CX · deposits and unhappy Hellopeter reviews</p>
+          <h2>Nedbank’s unhappy-review share sits below its deposit share</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Bank</th>
+                <th>Deposit share</th>
+                <th>1–2 star share</th>
+                <th>Tilt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>FNB</td>
+                <td>26.4%</td>
+                <td>36.9%</td>
+                <td>+10.5</td>
+              </tr>
+              <tr>
+                <td>Capitec</td>
+                <td>9.9%</td>
+                <td>15.0%</td>
+                <td>+5.1</td>
+              </tr>
+              <tr>
+                <td>Standard Bank</td>
+                <td>21.5%</td>
+                <td>18.3%</td>
+                <td>−3.2</td>
+              </tr>
+              <tr class="is-nedbank">
+                <td>Nedbank</td>
+                <td>19.4%</td>
+                <td>13.8%</td>
+                <td>−5.6</td>
+              </tr>
+              <tr>
+                <td>Absa</td>
+                <td>22.8%</td>
+                <td>16.0%</td>
+                <td>−6.8</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            Deposits are October 2026 SARB BA900 retail deposits. Nedbank
+            holds 19.4% of these five banks’ deposits and 13.8% of their
+            unhappy Hellopeter reviews, 662 reviews. A negative tilt means
+            the unhappy-review share is smaller than the deposit share.
+            Absa’s tilt is lower still, at −6.8. On digital mentions of those
+            unhappy reviews, Nedbank’s tilt is −6.4.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Close">
+          <p class="eyebrow">What a Nedbank room can take from the two dashboards</p>
+          <h2>The customer review is the voice.<br />The economy is the room.</h2>
+          <ol class="close-list">
+            <li>Nedbank customers are living with 5.4% inflation, 10.75% prime, and 33.7% unemployment.</li>
+            <li>The ten-bank public record averages 2.75 stars. Nedbank’s combined record averages 2.22, with 68.5% rated 1 or 2.</li>
+            <li>Hellopeter averages 1.22. The app stores average 3.58, the lowest of the six scale leaders in this slice.</li>
+            <li>Fees, transactions, customer service, and fair treatment sit closest to the household pressure SA Analytics describes.</li>
+            <li>Against deposits, Nedbank’s unhappy Hellopeter share is below its deposit share. The tilt is −5.6.</li>
+          </ol>
+          <div class="pair">
+            <a href="https://bank-cx-sentiments-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open Banking CX</a>
+            <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open SA Analytics</a>
+            <a href="deck.html">Open the original deck</a>
+          </div>
+          <p class="note">
+            Sources: Banking CX public reviews; SA Analytics figures from the
+            South African Reserve Bank, Statistics South Africa, and related
+            published series shown on the dashboard. Economy figures are those
+            displayed when the screenshots were taken. Nedbank review figures
+            are the stored Banking CX slice read on 1 January 2027.
+          </p>
+        </section>
+      </main>
+
+      <footer class="deck-nav">
+        <button type="button" id="prev">Previous</button>
+        <p>Arrow keys or space to move</p>
+        <button type="button" id="next">Next</button>
+      </footer>
+    </div>
+    <script src="deck.js"></script>
+  </body>
+</html>

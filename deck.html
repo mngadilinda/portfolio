@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Two dashboards, one picture</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="deck.css" />
+  </head>
+  <body>
+    <div class="deck" id="deck">
+      <header class="deck-bar">
+        <p class="deck-kicker">Banking CX · SA Analytics</p>
+        <p class="deck-count"><span id="slide-now">1</span> / <span id="slide-total">12</span></p>
+      </header>
+
+      <main>
+        <section class="slide is-active" data-title="Title">
+          <p class="eyebrow">A reading of two live dashboards</p>
+          <h1>Two dashboards,<br />one picture</h1>
+          <p class="lede">
+            Banking CX records what customers say about South African banks.
+            SA Analytics records the economy those customers are living in.
+            Read side by side, they describe the same household from two directions.
+          </p>
+          <div class="pair">
+            <a href="https://bank-cx-sentiments-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Banking CX</a>
+            <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">SA Analytics</a>
+          </div>
+        </section>
+
+        <section class="slide" data-title="How to read them">
+          <p class="eyebrow">Method</p>
+          <h2>Each dashboard answers a different question</h2>
+          <div class="split">
+            <article>
+              <p class="label">Banking CX</p>
+              <h3>What did the customer report?</h3>
+              <p>
+                Public Hellopeter and app-store reviews for ten banks, from
+                September 2026. Stars are the customer’s own rating. Themes are
+                what the review mentions. Reviewer names are not stored.
+              </p>
+            </article>
+            <article>
+              <p class="label">SA Analytics</p>
+              <h3>What conditions surround that customer?</h3>
+              <p>
+                Latest published figures for prices, interest rates, the rand,
+                growth, jobs, household wealth, income, spending, provinces,
+                and firms.
+              </p>
+            </article>
+          </div>
+          <p class="note">
+            The dashboards do not prove that the economy caused a review.
+            They show whether the complaints and the household numbers belong
+            in the same conversation.
+          </p>
+        </section>
+
+        <section class="slide" data-title="The economy now">
+          <p class="eyebrow">SA Analytics · latest published figures</p>
+          <h2>Money is expensive, growth is thin, jobs are scarce</h2>
+          <div class="metrics">
+            <div><strong>5.4%</strong><span>Headline CPI, November 2026</span></div>
+            <div><strong>7.9%</strong><span>Producer prices, November 2026</span></div>
+            <div><strong>10.75%</strong><span>Prime lending rate</span></div>
+            <div><strong>7.25%</strong><span>SARB policy rate</span></div>
+            <div><strong>R17.75</strong><span>Rand per US dollar</span></div>
+            <div><strong>0.4%</strong><span>GDP growth, Q3 2026</span></div>
+            <div><strong>33.7%</strong><span>Official unemployment, Q3 2026</span></div>
+            <div><strong>8.6m</strong><span>People unemployed</span></div>
+          </div>
+          <p class="note">
+            Headline inflation is above 5%. Prime is 10.75%. One in three people
+            in the labour force is unemployed. That is the setting in which a
+            bank fee, a failed payment, or a locked app is felt.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Households">
+          <p class="eyebrow">SA Analytics · income, spending, and affordability</p>
+          <h2>Households are spending, and carrying debt</h2>
+          <div class="split">
+            <div class="metrics compact">
+              <div><strong>R5,261bn</strong><span>Disposable income, Q3 2026 annualised</span></div>
+              <div><strong>R5,346bn</strong><span>Household consumption</span></div>
+              <div><strong>61.3%</strong><span>Debt as a share of disposable income</span></div>
+              <div><strong>8.3%</strong><span>Debt-service cost as a share of disposable income</span></div>
+            </div>
+            <div>
+              <p class="label">Where spending goes</p>
+              <ul class="bars">
+                <li><span>Food and non-alcoholic beverages</span><b>16.9%</b></li>
+                <li><span>Transport</span><b>16.5%</b></li>
+                <li><span>Housing, water, electricity and fuels</span><b>14.9%</b></li>
+                <li><span>Miscellaneous goods and services</span><b>12.1%</b></li>
+              </ul>
+              <p class="note">
+                Food, transport, and housing already take a large share of
+                spending. Debt service takes another 8.3% of disposable income.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" data-title="Work">
+          <p class="eyebrow">SA Analytics · employment, Q3 2026</p>
+          <h2>The national jobs picture is already tight, and provinces differ</h2>
+          <div class="metrics">
+            <div><strong>16.8m</strong><span>Employed</span></div>
+            <div><strong>8.6m</strong><span>Unemployed</span></div>
+            <div><strong>59.9%</strong><span>Participation rate</span></div>
+            <div><strong>33.7%</strong><span>South Africa unemployment</span></div>
+          </div>
+          <div class="province">
+            <p><span>Western Cape</span><b>19.4%</b></p>
+            <p><span>Limpopo</span><b>30.2%</b></p>
+            <p><span>KwaZulu-Natal</span><b>33.3%</b></p>
+            <p><span>Gauteng</span><b>35.7%</b></p>
+            <p><span>North West</span><b>38.1%</b></p>
+            <p><span>Eastern Cape</span><b>44.3%</b></p>
+          </div>
+          <p class="note">
+            A single national bank score sits on top of very different local
+            labour markets. Western Cape unemployment is 19.4%. Eastern Cape
+            unemployment is 44.3%.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Customer voice">
+          <p class="eyebrow">Banking CX · Hellopeter and app stores</p>
+          <h2>The public review record is harsh</h2>
+          <div class="metrics">
+            <div><strong>12,627</strong><span>Stored reviews</span></div>
+            <div><strong>10</strong><span>Banks</span></div>
+            <div><strong>2.75</strong><span>Average stars</span></div>
+            <div><strong>55%</strong><span>Share rated 1 or 2 stars</span></div>
+          </div>
+          <p class="note">
+            This page mixes Hellopeter and app-store reviews published from
+            September 2026. Share of reviews is how those stored reviews split
+            across banks, not a share of customers or deposits.
+          </p>
+          <div class="theme-grid">
+            <p><span>FNB fees and pricing</span><b>1.2 stars</b></p>
+            <p><span>FNB transactions</span><b>1.2 stars</b></p>
+            <p><span>FNB digital banking</span><b>2.1 stars</b></p>
+            <p><span>GoTyme digital banking</span><b>3.9 stars</b></p>
+          </div>
+        </section>
+
+        <section class="slide" data-title="Where they meet">
+          <p class="eyebrow">The two dashboards together</p>
+          <h2>The same pressure shows up as a price, a job, and a bank complaint</h2>
+          <div class="ties">
+            <article>
+              <p class="label">Credit and fees</p>
+              <p>
+                Prime is 10.75% and debt service is 8.3% of disposable income.
+                On Banking CX, fees and pricing is one of the themes where
+                average stars fall close to 1.
+              </p>
+            </article>
+            <article>
+              <p class="label">Jobs and access</p>
+              <p>
+                Unemployment is 33.7%. A failed login, a blocked account, or a
+                slow reversal is harder to absorb when work is already scarce.
+              </p>
+            </article>
+            <article>
+              <p class="label">Everyday payments</p>
+              <p>
+                Food, transport, and housing dominate spending. Transaction
+                complaints sit on the same daily path: paying, transferring,
+                and keeping the account usable.
+              </p>
+            </article>
+            <article>
+              <p class="label">One country, many conditions</p>
+              <p>
+                Provincial unemployment runs from 19.4% to 44.3%. Banking CX
+                reports a national review picture. The economy page is the
+                reminder that the customer base is not uniform.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="slide" data-title="Two review rooms">
+          <p class="eyebrow">Banking CX · source matters</p>
+          <h2>Hellopeter and the app stores do not tell the same story</h2>
+          <div class="split">
+            <article>
+              <p class="label">South African page</p>
+              <h3>Hellopeter and app stores</h3>
+              <div class="metrics compact">
+                <div><strong>12,627</strong><span>Reviews</span></div>
+                <div><strong>2.75</strong><span>Average stars</span></div>
+                <div><strong>55%</strong><span>1–2 star share</span></div>
+              </div>
+            </article>
+            <article>
+              <p class="label">Comparison page</p>
+              <h3>App-store reviews only</h3>
+              <div class="metrics compact">
+                <div><strong>5,899</strong><span>South Africa reviews</span></div>
+                <div><strong>3.96</strong><span>Average stars</span></div>
+                <div><strong>23%</strong><span>1–2 star share</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="note">
+            On the shared app-store window, South Africa averages 3.96 stars
+            against 3.51 for the global reference set. The 2.75 average on the
+            home page is a different slice, pulled down by Hellopeter.
+          </p>
+        </section>
+
+        <section class="slide" data-title="International comparison">
+          <p class="eyebrow">Banking CX · app-store comparison, scale leaders</p>
+          <h2>On app stores, South African banks sit above most regional sets</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Set</th>
+                <th>Reviews</th>
+                <th>Average stars</th>
+                <th>1–2 star share</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>South Africa</td>
+                <td>4,415</td>
+                <td>3.91</td>
+                <td>24%</td>
+              </tr>
+              <tr>
+                <td>South America</td>
+                <td>1,839</td>
+                <td>4.00</td>
+                <td>24%</td>
+              </tr>
+              <tr>
+                <td>United States</td>
+                <td>3,012</td>
+                <td>3.44</td>
+                <td>36%</td>
+              </tr>
+              <tr>
+                <td>Europe</td>
+                <td>1,110</td>
+                <td>3.27</td>
+                <td>41%</td>
+              </tr>
+              <tr>
+                <td>Asia</td>
+                <td>432</td>
+                <td>3.16</td>
+                <td>43%</td>
+              </tr>
+              <tr>
+                <td>Australia</td>
+                <td>446</td>
+                <td>2.83</td>
+                <td>50%</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            These rows use Google Play and Apple reviews for the South African
+            scale leaders, compared with each region on the shared dates.
+            South America is the only set in this group with a higher average.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Scale leaders">
+          <p class="eyebrow">Banking CX · deposits and unhappy Hellopeter reviews</p>
+          <h2>Complaint share does not follow deposit share</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Bank</th>
+                <th>Deposit share</th>
+                <th>1–2 star share</th>
+                <th>Tilt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>FNB</td>
+                <td>26.4%</td>
+                <td>36.9%</td>
+                <td>+10.5</td>
+              </tr>
+              <tr>
+                <td>Capitec</td>
+                <td>9.9%</td>
+                <td>15.0%</td>
+                <td>+5.1</td>
+              </tr>
+              <tr>
+                <td>Standard Bank</td>
+                <td>21.5%</td>
+                <td>18.3%</td>
+                <td>−3.2</td>
+              </tr>
+              <tr>
+                <td>Nedbank</td>
+                <td>19.4%</td>
+                <td>13.8%</td>
+                <td>−5.6</td>
+              </tr>
+              <tr>
+                <td>Absa</td>
+                <td>22.8%</td>
+                <td>16.0%</td>
+                <td>−6.8</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            Deposits are October 2026 SARB BA900 retail deposits. A positive
+            tilt means the bank holds more of the unhappy Hellopeter reviews
+            than of the deposits. FNB and Capitec sit above their deposit share.
+            Read with SA Analytics, these are also the banks many households
+            meet in everyday payments.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Firms">
+          <p class="eyebrow">SA Analytics · production, sales, and firms</p>
+          <h2>The business side of the economy is uneven too</h2>
+          <div class="metrics">
+            <div><strong>R3,957bn</strong><span>Formal business turnover, Q3 2026</span></div>
+            <div><strong>+2.1%</strong><span>Retail trade volume, October, year on year</span></div>
+            <div><strong>−4.2%</strong><span>Manufacturing production, October, year on year</span></div>
+            <div><strong>189</strong><span>Liquidations, November 2026</span></div>
+          </div>
+          <p class="note">
+            Retail is growing. Manufacturing production is down. Banking CX
+            also stores reviews tagged as business banking, so the firm picture
+            and the customer-review picture can be opened on the same question:
+            who is under strain, and where does that strain get reported?
+          </p>
+        </section>
+
+        <section class="slide" data-title="Close">
+          <p class="eyebrow">What the two dashboards say together</p>
+          <h2>The customer review is the voice.<br />The economy is the room.</h2>
+          <ol class="close-list">
+            <li>Households face 5.4% inflation, 10.75% prime, and 33.7% unemployment.</li>
+            <li>Public bank reviews from September 2026 average 2.75 stars, with 55% rated 1 or 2.</li>
+            <li>App-store scores are milder, and stronger than several regional reference sets.</li>
+            <li>Fees, transactions, and access complaints sit closest to the household pressure SA Analytics describes.</li>
+          </ol>
+          <div class="pair">
+            <a href="https://bank-cx-sentiments-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open Banking CX</a>
+            <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open SA Analytics</a>
+          </div>
+          <p class="note">
+            Sources: Banking CX public reviews; SA Analytics figures from the
+            South African Reserve Bank, Statistics South Africa, and related
+            published series shown on the dashboard. Figures are those displayed
+            when the screenshots were taken.
+          </p>
+        </section>
+      </main>
+
+      <footer class="deck-nav">
+        <button type="button" id="prev">Previous</button>
+        <p>Arrow keys or space to move</p>
+        <button type="button" id="next">Next</button>
+      </footer>
+    </div>
+    <script src="deck.js"></script>
+  </body>
+</html>
