@@ -13,21 +13,22 @@
     />
     <link rel="stylesheet" href="deck.css" />
     <link rel="stylesheet" href="deck-nedbank.css" />
+    <link rel="stylesheet" href="deck-forecast.css" />
   </head>
   <body>
     <div class="deck" id="deck">
       <header class="deck-bar">
         <p class="deck-kicker">Banking CX · SA Analytics · Nedbank reading</p>
-        <p class="deck-count"><span id="slide-now">1</span> / <span id="slide-total">13</span></p>
+        <p class="deck-count"><span id="slide-now">1</span> / <span id="slide-total">17</span></p>
       </header>
 
       <main>
         <section class="slide is-active" data-title="Title">
-          <p class="eyebrow">From a Nedbank seat</p>
+          <p class="eyebrow">The same picture, from a Nedbank seat</p>
           <h1>Two dashboards,<br />one household</h1>
           <p class="lede">
-            Banking CX records what clients say about South African banks.
-            SA Analytics records the economy those clients are living in.
+            Banking CX records what customers say about South African banks.
+            SA Analytics records the economy those customers are living in.
             This reading keeps that shared picture, and looks at it from
             Nedbank’s side of the market.
           </p>
@@ -39,7 +40,7 @@
 
         <section class="slide" data-title="How to read them">
           <p class="eyebrow">Method</p>
-          <h2>The market view. in a Nedbank view.</h2>
+          <h2>The market stays in view. Nedbank is the seat.</h2>
           <div class="split">
             <article>
               <p class="label">What stays the same</p>
@@ -56,7 +57,8 @@
               <p>
                 A Nedbank audience hears where its own public record sits
                 inside that market: the score, the themes, the source split,
-                and the deposit comparison.
+                and the deposit comparison. The next-quarter slides then ask
+                whether that household room stays tight.
               </p>
             </article>
           </div>
@@ -136,6 +138,97 @@
             Western Cape unemployment is 19.4%. Eastern Cape unemployment is
             44.3%. A single Nedbank score, like a single national bank score,
             sits on top of those different conditions.
+          </p>
+        </section>
+
+        <section class="slide" data-title="CPI path">
+          <p class="eyebrow">SA Analytics · SARIMA · December 2026 to February 2027</p>
+          <h2>Inflation stays near the rate Nedbank customers already face</h2>
+          <div class="chart-block">
+            <div id="cpi-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Published rate
+              <span class="swatch forecast"></span>SARIMA path
+              <span class="swatch range"></span>80% range
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>5.3%</strong><span>December 2026, range 5.0% to 5.7%</span></div>
+            <div><strong>5.3%</strong><span>January 2027, range 4.7% to 6.0%</span></div>
+            <div><strong>5.6%</strong><span>February 2027, range 4.7% to 6.5%</span></div>
+          </div>
+          <p class="note">
+            Latest published CPI is 5.4% in November 2026. The chart shows the
+            last two years of the stored 12-month rate. A fee, a debit order,
+            or a late payment is still felt inside a rate near 5%.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Retail index">
+          <p class="eyebrow">SA Analytics · retail trade volume · naive · November 2026 to January 2027</p>
+          <h2>The spending index stays at its latest level</h2>
+          <div class="chart-block">
+            <div id="retail-index-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Stored index
+              <span class="swatch forecast"></span>Naive path
+              <span class="swatch range"></span>80% range
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>108.0</strong><span>November 2026, range 106.5 to 109.4</span></div>
+            <div><strong>108.0</strong><span>December 2026, range 106.3 to 109.6</span></div>
+            <div><strong>108.0</strong><span>January 2027, range 106.2 to 109.8</span></div>
+          </div>
+          <p class="note">
+            Source: Reserve Bank series MAN5008F, 2019 = 100. Latest index
+            108.0 in October 2026. The naive forecast holds that latest level.
+            This is the series the test supports, before any year-on-year
+            conversion.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Retail year on year">
+          <p class="eyebrow">Same index, converted to a year-on-year rate</p>
+          <h2>Retail growth stays modest. The published +2.1% stays separate</h2>
+          <div class="chart-block">
+            <div id="retail-yoy-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Index year-on-year
+              <span class="swatch forecast"></span>Naive path from the index
+              <span class="swatch range"></span>80% range
+              <span class="swatch marker"></span>Stats SA +2.1%
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>1.0%</strong><span>November 2026, range −0.3% to 2.3%</span></div>
+            <div><strong>1.7%</strong><span>December 2026, range 0.2% to 3.2%</span></div>
+            <div><strong>0.8%</strong><span>January 2027, range −0.8% to 2.5%</span></div>
+          </div>
+          <p class="note">
+            October 2026 index year-on-year change: 1.8%. Stats SA, published
+            9 December 2026: +2.1%. Everyday Nedbank payments still sit on
+            food, transport, and housing. The forecast path is the naive index
+            path divided by the index from a year earlier.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Next quarter">
+          <p class="eyebrow">The next quarter, from a Nedbank seat</p>
+          <h2>The room stays tight. The review still has its own voice.</h2>
+          <div class="metrics compact">
+            <div><strong>5.3%</strong><span>SARIMA CPI, December 2026</span></div>
+            <div><strong>5.4%</strong><span>Latest published CPI, November 2026</span></div>
+            <div><strong>1.0%</strong><span>Naive retail index year-on-year, November 2026</span></div>
+            <div><strong>+2.1%</strong><span>Published Stats SA retail sales, October 2026</span></div>
+          </div>
+          <p class="note">
+            Read beside the Nedbank public record, the next sentence is
+            narrow: inflation is still around 5%, and the retail index is not
+            showing a fresh break from its latest level. Fees, transactions,
+            customer service, and fair treatment remain the themes closest to
+            that household pressure. The forecast does not show that the
+            economy caused a Nedbank review.
           </p>
         </section>
 
@@ -253,6 +346,11 @@
               </p>
             </article>
           </div>
+          <p class="note">
+            The next quarter still looks like this same room: CPI near 5%,
+            and retail volume near its latest level. That does not show that
+            the economy caused a Nedbank review.
+          </p>
         </section>
 
         <section class="slide" data-title="Themes">
@@ -467,6 +565,7 @@
           <h2>The customer review is the voice.<br />The economy is the room.</h2>
           <ol class="close-list">
             <li>Nedbank customers are living with 5.4% inflation, 10.75% prime, and 33.7% unemployment.</li>
+            <li>SARIMA keeps headline CPI near 5.3% to 5.6% through February 2027. The retail index forecast stays near 108.0.</li>
             <li>The ten-bank public record averages 2.75 stars. Nedbank’s combined record averages 2.22, with 68.5% rated 1 or 2.</li>
             <li>Hellopeter averages 1.22. The app stores average 3.58, the lowest of the six scale leaders in this slice.</li>
             <li>Fees, transactions, customer service, and fair treatment sit closest to the household pressure SA Analytics describes.</li>
@@ -476,13 +575,16 @@
             <a href="https://bank-cx-sentiments-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open Banking CX</a>
             <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open SA Analytics</a>
             <a href="deck.html">Open the original deck</a>
+            <a href="deck-forecast.html">Open the forecast report</a>
           </div>
           <p class="note">
             Sources: Banking CX public reviews; SA Analytics figures from the
             South African Reserve Bank, Statistics South Africa, and related
             published series shown on the dashboard. Economy figures are those
             displayed when the screenshots were taken. Nedbank review figures
-            are the stored Banking CX slice read on 1 January 2027.
+            are the stored Banking CX slice read on 1 January 2027. Forecast
+            ranges are 80% bands from the rolling test. The published Stats SA
+            retail figure remains +2.1% for October 2026.
           </p>
         </section>
       </main>
@@ -494,5 +596,6 @@
       </footer>
     </div>
     <script src="deck.js"></script>
+    <script src="deck-forecast.js"></script>
   </body>
 </html>

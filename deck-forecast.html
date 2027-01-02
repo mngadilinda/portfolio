@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Household pressure, the next quarter</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="deck.css" />
+    <link rel="stylesheet" href="deck-forecast.css" />
+  </head>
+  <body>
+    <div class="deck" id="deck">
+      <header class="deck-bar">
+        <p class="deck-kicker">SA Analytics · forecast report</p>
+        <p class="deck-count"><span id="slide-now">1</span> / <span id="slide-total">9</span></p>
+      </header>
+
+      <main>
+        <section class="slide is-active" data-title="Title">
+          <p class="eyebrow">A companion to the two-dashboard picture</p>
+          <h1>Household pressure,<br />the next quarter</h1>
+          <p class="lede">
+            The existing decks record the latest published figures. This report
+            asks whether that room stays tight over the next one to three months.
+          </p>
+          <div class="pair">
+            <a href="deck.html">Open the current deck</a>
+            <a href="deck-nedbank.html">Open the Nedbank reading</a>
+          </div>
+        </section>
+
+        <section class="slide" data-title="How to read it">
+          <p class="eyebrow">Method</p>
+          <h2>Each forecast stays tied to the stored series</h2>
+          <div class="split">
+            <article>
+              <p class="label">Headline CPI</p>
+              <h3>The stored 12-month rate</h3>
+              <p>
+                Latest published figure: 5.4% in November 2026. SARIMA is the
+                model that beat naive and seasonal naive on the 36-month
+                rolling test.
+              </p>
+            </article>
+            <article>
+              <p class="label">Retail trade</p>
+              <h3>The stored volume index</h3>
+              <p>
+                Latest index: 108.0 in October 2026. Naive remains the forecast
+                the test supports. The year-on-year path is calculated from
+                that same index.
+              </p>
+            </article>
+          </div>
+          <p class="note">
+            The published Stats SA retail figure, +2.1% for October 2026, stays
+            separate from the index calculation. A forecast describes where
+            household pressure may go. It does not show that the economy caused
+            a review.
+          </p>
+        </section>
+
+        <section class="slide" data-title="CPI path">
+          <p class="eyebrow">Headline CPI · SARIMA · December 2026 to February 2027</p>
+          <h2>Inflation stays near the latest published rate</h2>
+          <div class="chart-block">
+            <div id="cpi-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Published rate
+              <span class="swatch forecast"></span>SARIMA path
+              <span class="swatch range"></span>80% range
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>5.3%</strong><span>December 2026, range 5.0% to 5.7%</span></div>
+            <div><strong>5.3%</strong><span>January 2027, range 4.7% to 6.0%</span></div>
+            <div><strong>5.6%</strong><span>February 2027, range 4.7% to 6.5%</span></div>
+          </div>
+          <p class="note">
+            The chart shows the last two years of the stored 12-month rate.
+            The model itself was fitted on history from 2008. Latest published
+            CPI is 5.4% in November 2026.
+          </p>
+        </section>
+
+        <section class="slide" data-title="CPI test">
+          <p class="eyebrow">Rolling test · last 36 months · one month ahead</p>
+          <h2>SARIMA is the CPI model that cleared both baselines</h2>
+          <div class="chart-block">
+            <div id="cpi-error-chart"></div>
+            <p class="legend">Mean absolute error, percentage points. Lower is closer to the later published rate.</p>
+          </div>
+          <p class="note">
+            One month ahead, SARIMA’s error is 0.25 percentage points. Naive is
+            0.29. Seasonal naive is 1.41. SARIMA also has the lowest error two
+            and three months ahead.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Retail index">
+          <p class="eyebrow">Retail trade volume · naive · November 2026 to January 2027</p>
+          <h2>The index forecast stays at the latest level</h2>
+          <div class="chart-block">
+            <div id="retail-index-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Stored index
+              <span class="swatch forecast"></span>Naive path
+              <span class="swatch range"></span>80% range
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>108.0</strong><span>November 2026, range 106.5 to 109.4</span></div>
+            <div><strong>108.0</strong><span>December 2026, range 106.3 to 109.6</span></div>
+            <div><strong>108.0</strong><span>January 2027, range 106.2 to 109.8</span></div>
+          </div>
+          <p class="note">
+            Source: Reserve Bank series MAN5008F, 2019 = 100. Latest index
+            108.0 in October 2026. The naive forecast holds that latest level.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Retail year on year">
+          <p class="eyebrow">Same index, converted to a year-on-year rate</p>
+          <h2>The published +2.1% stays a separate figure</h2>
+          <div class="chart-block">
+            <div id="retail-yoy-chart"></div>
+            <p class="legend">
+              <span class="swatch history"></span>Index year-on-year
+              <span class="swatch forecast"></span>Naive path from the index
+              <span class="swatch range"></span>80% range
+              <span class="swatch marker"></span>Stats SA +2.1%
+            </p>
+          </div>
+          <div class="forecast-figures">
+            <div><strong>1.0%</strong><span>November 2026, range −0.3% to 2.3%</span></div>
+            <div><strong>1.7%</strong><span>December 2026, range 0.2% to 3.2%</span></div>
+            <div><strong>0.8%</strong><span>January 2027, range −0.8% to 2.5%</span></div>
+          </div>
+          <p class="note">
+            October 2026 index year-on-year change: 1.8%. Stats SA, published
+            9 December 2026: +2.1%. The forecast path is the naive index path
+            divided by the index from a year earlier.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Retail test">
+          <p class="eyebrow">Rolling test · last 36 months · one month ahead</p>
+          <h2>On the retail index, naive remains the forecast to beat</h2>
+          <div class="chart-block">
+            <div id="retail-error-chart"></div>
+            <p class="legend">Mean absolute error, index points. Lower is closer to the later published index.</p>
+          </div>
+          <p class="note">
+            One month ahead, naive’s error is 0.94 index points. SARIMA is
+            1.06, Holt-Winters 1.05, and ARIMA 1.08. After conversion to a
+            year-on-year rate, naive still has the smallest error.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Beside the reviews">
+          <p class="eyebrow">How the forecast joins the existing decks</p>
+          <h2>The next quarter still looks like the room the reviews describe</h2>
+          <div class="metrics compact">
+            <div><strong>5.3%</strong><span>SARIMA CPI, December 2026</span></div>
+            <div><strong>5.4%</strong><span>Latest published CPI, November 2026</span></div>
+            <div><strong>1.0%</strong><span>Naive retail index year-on-year, November 2026</span></div>
+            <div><strong>+2.1%</strong><span>Published Stats SA retail sales, October 2026</span></div>
+          </div>
+          <p class="note">
+            Read beside Banking CX, the next sentence is narrow: inflation is
+            still around 5%, and the retail index is not showing a fresh break
+            from its latest level. Fees, transactions, and everyday payments
+            remain the themes closest to that household pressure. The forecast
+            does not show that the economy caused a review.
+          </p>
+        </section>
+
+        <section class="slide" data-title="Close">
+          <p class="eyebrow">What this report can say</p>
+          <h2>The room stays tight.<br />The review still has its own voice.</h2>
+          <ol class="close-list">
+            <li>SARIMA puts headline CPI near 5.3% to 5.6% through February 2027, with a range that still includes 5%.</li>
+            <li>The retail forecast that cleared the test is naive: the index stays near 108.0, and the converted year-on-year path stays near 1% to 2%.</li>
+            <li>The published Stats SA figure remains +2.1% for October 2026. The index calculation is a different number.</li>
+            <li>A forecast can say where household pressure is heading. It still does not prove that the economy caused a review.</li>
+          </ol>
+          <div class="pair">
+            <a href="deck.html">Back to the current deck</a>
+            <a href="deck-nedbank.html">Open the Nedbank reading</a>
+            <a href="https://saanalytics-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open SA Analytics</a>
+          </div>
+          <p class="note">
+            Sources: SA Analytics warehouse, Reserve Bank series CPI1000F and
+            MAN5008F, and the Statistics South Africa retail trade release for
+            October 2026. Ranges are 80% bands from the rolling test.
+          </p>
+        </section>
+      </main>
+
+      <footer class="deck-nav">
+        <button type="button" id="prev">Previous</button>
+        <p>Arrow keys or space to move</p>
+        <button type="button" id="next">Next</button>
+      </footer>
+    </div>
+    <script src="deck.js"></script>
+    <script src="deck-forecast.js"></script>
+  </body>
+</html>

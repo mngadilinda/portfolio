@@ -1,0 +1,136 @@
+.chart-block {
+  margin-top: 4px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 10px 12px 6px;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart .grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.chart .history-line,
+.chart .forecast-line {
+  fill: none;
+  stroke-width: 2.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart .history-line {
+  stroke: var(--ink);
+}
+
+.chart .forecast-line {
+  stroke: var(--accent);
+}
+
+.chart .range {
+  fill: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.chart .tick,
+.chart .axis-label,
+.chart .bar-value,
+.chart .marker-label {
+  fill: var(--muted);
+  font-family: "Outfit", sans-serif;
+  font-size: 13px;
+}
+
+.chart .marker-label,
+.chart .marker {
+  fill: var(--ink);
+}
+
+.chart .marker-label {
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 5px;
+}
+
+.chart .bar {
+  fill: #d9cfc0;
+}
+
+.chart .bar.winner {
+  fill: var(--accent);
+}
+
+.legend {
+  margin: 2px 8px 8px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  margin: 0 6px 0 12px;
+  vertical-align: middle;
+  background: var(--ink);
+}
+
+.swatch.forecast {
+  background: var(--accent);
+}
+
+.swatch.range {
+  height: 10px;
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.swatch.marker {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.forecast-figures {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.forecast-figures div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px 16px;
+}
+
+.forecast-figures strong {
+  display: block;
+  font-family: "Fraunces", serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.forecast-figures span {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.slide:has(.chart-block) h2 {
+  margin-bottom: 16px;
+  font-size: clamp(1.8rem, 3.4vw, 2.7rem);
+}
+
+@media (max-width: 820px) {
+  .forecast-figures {
+    grid-template-columns: 1fr;
+  }
+}
